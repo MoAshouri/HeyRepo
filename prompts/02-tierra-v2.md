@@ -1,0 +1,8 @@
+Revise the existing one-page portfolio in the `tierra/` folder. Keep the same bio, projects, supplied assets, contact details, and working links. Use a dark visual direction with cyan and violet lighting and apply the following four changes in this pass.
+
+1. **Glassmorphism.** Use a dark matte base and place a soft cyan and violet glow behind the navigation and featured project card so the blur has visible detail to work with. Give those surfaces a translucent tint, roughly 16 pixels of backdrop blur, and a fine translucent light border. Keep text and controls readable.
+2. **Staggered hero entrance.** On the initial page load, reveal the headline, description, and primary button in that order, starting each about 80 milliseconds after the previous one. Fade each element in and move it upward roughly 14 pixels over about 450 milliseconds.
+3. **Project image mask reveal.** When roughly a quarter of the featured project image's frame enters the viewport, reveal the image from bottom to top over about 550 milliseconds. Play it once. Keep the frame and project text stationary and preserve normal scrolling.
+4. **Cursor spotlight.** On desktop pointers that support hover, add a subtle radial light that follows the cursor inside the featured project card. Clip it to the rounded card edge and fade it out when the pointer leaves. Keep the card content and links stationary. On touch screens, use a soft static highlight.
+
+When reduced motion is enabled, show the hero and project image immediately and use a static card highlight. Check the page on desktop and at a 390 × 844 mobile viewport. Verify that the primary action still jumps to the project section and that project and contact links remain usable. Keep implementation changes inside `tierra/`.
