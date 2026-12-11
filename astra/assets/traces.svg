@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 600" fill="none">
+ <defs>
+  <g id="tracks" stroke="#399bfb" stroke-width="1">
+   <path opacity=".4" d="m321 275-145-84v-42L72 89m234 193L70 146m256 172L143 213H85L0 164M307 337 169 257h-51L0 189M355 366 155 481h-55L0 539m344-180L95 503H27m280-158-120 69h-78L4 475m339-90-153 88v50l-73 42m249-151-130 75v49l-94 55"/>
+   <path opacity=".65" d="m323 300-151-87m-46 44L47 211m238 169-72 42h-83M99 496l31-18m101 26v-18l57-33"/>
+   <g fill="#42bafa" stroke="none"><circle cx="176" cy="149" r="2"/><circle cx="143" cy="213" r="3"/><circle cx="118" cy="257" r="2"/><circle cx="187" cy="414" r="2"/><circle cx="155" cy="481" r="3"/><circle cx="190" cy="523" r="2"/></g>
+  </g>
+ </defs>
+ <use href="#tracks"/><use href="#tracks" transform="translate(860 0) scale(-1 1)"/>
+</svg>
